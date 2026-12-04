@@ -1,6 +1,5 @@
 ---
-judul: Terjebak Rutinitas Bikin Otak Jadi Kaku? Catatan Kecil dari Ruang
-  Rekrutmen ke Kehidupan Sehari-hari
+judul: Terjebak Rutinitas Bikin Otak Jadi Kaku? Catatan Kecil dari Ruang Rekrutmen ke Kehidupan Sehari-hari
 ringkasan: Rutinitas yang terus berulang bisa membuat pola pikir kaku. Sesekali,
   kita perlu keluar dari kebiasaan agar tetap kritis dan terbuka pada hal baru.
 kategori: Perspectives
